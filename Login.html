@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<!-- saved from url=(0051)https://jornadarpa.com.br/alunos/desafios/cadfor25/ -->
+<html data-bs-theme="light" lang="pt-br"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no"><title>Alunos Jornada RPA</title><meta name="title" content="Portal dos Alunos da Jornada RPA na Prática"><meta name="theme-color" content="#ff9a00"><meta name="Description" content="Plataforma de alunos da Jornada RPA na Prática"><meta name="author" content="Alex Diogo"><link rel="apple-touch-icon" type="image/png" sizes="180x180" href="https://jornadarpa.com.br/alunos/assets/img/rocket_launch%20180x180.png"><link rel="icon" type="image/png" sizes="16x16" href="https://jornadarpa.com.br/alunos/assets/img/rocket_launch%2016x16.png"><link rel="icon" type="image/png" sizes="32x32" href="https://jornadarpa.com.br/alunos/assets/img/rocket_launch.png"><link rel="icon" type="image/png" sizes="180x180" href="https://jornadarpa.com.br/alunos/assets/img/rocket_launch%20180x180.png"><link rel="icon" type="image/png" sizes="192x192" href="https://jornadarpa.com.br/alunos/assets/img/rocket_launch%20192x192.png"><link rel="icon" type="image/png" sizes="512x512" href="https://jornadarpa.com.br/alunos/assets/img/rocket_launch%20512x512.png"><link rel="stylesheet" href="./Login_files/bootstrap.min.css"><link rel="stylesheet" href="./Login_files/css"><link rel="stylesheet" href="./Login_files/css(1)"><link rel="stylesheet" href="./Login_files/css(2)"><link rel="stylesheet" href="./Login_files/bss-overrides.css"><link rel="stylesheet" href="./Login_files/dataTables.bootstrap5.min.css"><link rel="stylesheet" href="./Login_files/bootstrap(1).min.css"></head><body><div class="container" style="background: #2a2a2a;"><img src="img/robo.png"></div><div class="container" style="padding-top: 20px;"><div class="row justify-content-center"><div class="col-md-4"><div class="card shadow-lg"><div class="card-body"><h4 class="text-center mb-4 card-title">Login</h4><form id="loginForm"><div class="mb-3"><label class="form-label" for="usuario">Usuário</label><input class="form-control form-control" type="email" id="usuario" required=""></div><div class="mb-3"><label class="form-label" for="senha">Senha</label><input class="form-control form-control" type="password" id="senha" required=""></div><div class="mb-3 form-check"><input type="checkbox" class="form-check-input" id="lgpd" required=""><label class="form-check-label" for="lgpd">                                    Li e aceito a política de privacidade                                </label></div><button class="btn btn-primary w-100" type="submit" id="btnLogin">Entrar</button></form></div></div></div></div></div><script>
+       console.log("Script carregado");
+ document.getElementById('loginForm').addEventListener('submit', function(e) {
+           console.log("teste");
+            e.preventDefault();
+
+            const usuario = document.getElementById('usuario').value;
+            const senha = document.getElementById('senha').value;
+            const lgpd = document.getElementById('lgpd').checked;
+
+            if (usuario === 'danilof.valeretto@hotmail.com' && senha === '123456' && lgpd) {
+                window.location.href = 'fornecedores.html';
+            } else {
+                alert('Credenciais ou aceitação da LGPD inválidas.');
+            }
+        });
+    </script><script src="./Login_files/jquery.min.js.download"></script><script src="./Login_files/bootstrap.bundle.min.js.download"></script><script src="./Login_files/bs-init.js.download"></script></body></html>
